@@ -1,0 +1,51 @@
+
+export const events = [
+    {
+        title: "Tech Summit 2025",
+        image: "/images/event1.png",
+        slug: "tech-summit-2025",
+        location: "San Francisco, CA",
+        date: "May 15, 2025",
+        time: "09:00 AM",
+    },
+    {
+        title: "AI Revolutions Hackathon",
+        image: "/images/event2.png",
+        slug: "ai-revolutions-hackathon",
+        location: "New York, NY",
+        date: "June 10, 2025",
+        time: "10:00 AM",
+    },
+    {
+        title: "Web Dev Conference",
+        image: "/images/event3.png",
+        slug: "web-dev-conf",
+        location: "Austin, TX",
+        date: "July 22, 2025",
+        time: "08:30 AM",
+    },
+    {
+        title: "CyberSecurity Meetup",
+        image: "/images/event4.png",
+        slug: "cyber-security-meetup",
+        location: "London, UK",
+        date: "August 05, 2025",
+        time: "06:00 PM",
+    },
+    {
+        title: "Cloud Computing Expo",
+        image: "/images/event5.png",
+        slug: "cloud-computing-expo",
+        location: "Seattle, WA",
+        date: "September 12, 2025",
+        time: "09:00 AM",
+    },
+    {
+        title: "Startup Weekend",
+        image: "/images/event6.png",
+        slug: "startup-weekend",
+        location: "Berlin, DE",
+        date: "October 01, 2025",
+        time: "05:00 PM",
+    },
+];
