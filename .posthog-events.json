@@ -1,0 +1,12 @@
+[
+  {
+    "eventName": "explore_btn_clicked",
+    "eventDescription": "User clicked the Explore MeetUps button to navigate to the events section",
+    "filePath": "components/ExploreBtn.tsx"
+  },
+  {
+    "eventName": "event_card_clicked",
+    "eventDescription": "User clicked on an event card to view event details",
+    "filePath": "components/EventCard.tsx"
+  }
+]
